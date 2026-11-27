@@ -1,28 +1,26 @@
 ---
 layout: page
 title: PaperRAG
-description: Scientific paper QA system with FastAPI, LangGraph, and controlled retrieval ablations.
-# img: assets/img/paperrag.png
+description: Paper discovery, cited question answering, and reproducible retrieval evaluation.
+# img: assets/img/paperrag.webp
 importance: 1
 category: engineering
 ---
 
-**PaperRAG** is an independent scientific paper question-answering system built with **LangGraph**, **FastAPI**, and **Streamlit**, evaluated on the QASPER benchmark (79,965 paragraphs and 5,049 questions).
+PaperRAG is my independent project for finding research papers and answering questions with paragraph-level citations. Built with Python, LangGraph, FastAPI, and Streamlit, it uses the QASPER corpus to evaluate retrieval and answer generation.
 
-[View Repository on GitHub](https://github.com/ybai1110/PaperRAG)
+[View the code on GitHub](https://github.com/ybai1110/PaperRAG)
 
-### Motivation
+### Retrieval and backend
 
-RAG systems over academic papers often look plausible in ad-hoc demos while quietly failing to cite actual evidence or justify the latency cost of heavier retrieval stacks. I built PaperRAG to pair a clean backend architecture with repeatable, controlled ablations.
+The system routes requests to paper discovery, question answering, or clarification. BM25 searches paper titles and abstracts first. For questions about a selected paper, evidence retrieval combines BM25 and latent semantic analysis. Generated citations are checked against retrieved evidence, and the system can abstain when evidence is insufficient.
 
-### Architecture & Engineering
+I built the data pipeline to map QASPER annotations to stable paragraph IDs, producing 79,965 paragraphs and 5,049 questions with a frozen corpus fingerprint. A 16-paper LRU cache reuses retrieval state for repeated questions about a selected paper.
 
-- **Retrieval & Orchestration:** Implemented modular BM25 and hybrid retrieval pipelines orchestrated through LangGraph and served via FastAPI.
-- **Connectors & Caching:** Added an arXiv metadata connector, a 16-paper LRU cache, and automated API and regression tests.
-- **Backend Infrastructure:** Actively containerizing and refactoring the persistence layer with Docker Compose, PostgreSQL, and Alembic migrations.
+### Evaluation
 
-### Evaluation Results
+The evaluation harness separates raw open-domain, paper-anchored, paper-oracle, and evidence-oracle conditions. I reproduced a 100-question validation benchmark across 281 papers with a matching corpus fingerprint.
 
-- **Validation Audit:** Audited 100 QASPER validation questions (88 paper-dependent) under a 4-condition evaluation protocol.
-- **BM25 vs. Hybrid Retrieval (43 held-out questions):** Hybrid retrieval improved nDCG@10 from `0.366` to `0.383` at roughly `12x` latency, quantifying the accuracy-latency trade-off.
-- **Retrieval Depth (5 vs. 10 passages):** Expanding top-k from 5 to 10 increased gold-evidence hit rate from `55.4%` to `70.3%` across 74 questions. In a 17-question GPT-4o-mini pilot, citation-supported answers rose from `3` to `10` at approximately `1.8x` input tokens.
+In a separate 43-question held-out study within individual papers, hybrid retrieval increased nDCG@10 from 0.366 to 0.383 at approximately 12 times the retrieval latency of BM25. This comparison measures the retrieval quality and latency tradeoff within that study, rather than overall answer quality.
+
+After caching, median evidence retrieval latency fell 97.7% to 99.4% across two test papers, with all 42 paired evidence rankings unchanged.

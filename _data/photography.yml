@@ -1,0 +1,1187 @@
+# Collections and source filenames correspond to the supplied local photo folders.
+# Edit alt text here and add an optional caption to any photo.
+
+- id: 2026-banff
+  title: "Banff, 2026"
+  source_folder: "2026 Banff"
+  photos:
+    - file: dsc05484.webp
+      source_file: "DSC05484.JPG"
+      alt: "Snow-covered peaks above town buildings"
+      width: 427
+      height: 640
+    - file: dsc05492.webp
+      source_file: "DSC05492.JPG"
+      alt: "A snowy road leading toward distant mountains"
+      width: 640
+      height: 427
+    - file: dsc05496.webp
+      source_file: "DSC05496.JPG"
+      alt: "A snowy trail through tall trees"
+      width: 640
+      height: 427
+    - file: dsc05497.webp
+      source_file: "DSC05497.JPG"
+      alt: "Mountain view through a snowy forest"
+      width: 427
+      height: 640
+    - file: dsc05537.webp
+      source_file: "DSC05537.JPG"
+      alt: "Fresh snow along a forest trail"
+      width: 427
+      height: 640
+    - file: dsc05541.webp
+      source_file: "DSC05541.JPG"
+      alt: "Snowy trees reflected in dark water"
+      width: 640
+      height: 427
+    - file: dsc05554.webp
+      source_file: "DSC05554.JPG"
+      alt: "People and a dog on a snowy trail"
+      width: 640
+      height: 427
+    - file: dsc05558.webp
+      source_file: "DSC05558.JPG"
+      alt: "A hiker on a snowy mountain trail"
+      width: 427
+      height: 640
+    - file: dsc05568.webp
+      source_file: "DSC05568.JPG"
+      alt: "A snow-covered picnic table beside a frozen lake"
+      width: 427
+      height: 640
+    - file: dsc05574.webp
+      source_file: "DSC05574.JPG"
+      alt: "Evergreen trees on a frozen lake"
+      width: 640
+      height: 427
+    - file: dsc05593.webp
+      source_file: "DSC05593.JPG"
+      alt: "An island of trees surrounded by snow"
+      width: 640
+      height: 427
+    - file: dsc05602.webp
+      source_file: "DSC05602.JPG"
+      alt: "Dark trees beneath a cloud-covered mountain"
+      width: 640
+      height: 427
+    - file: dsc05610.webp
+      source_file: "DSC05610.JPG"
+      alt: "Sunlit snow-covered mountain against blue sky"
+      width: 640
+      height: 427
+    - file: dsc05611.webp
+      source_file: "DSC05611.JPG"
+      alt: "Clouds above a snowy mountain ridge"
+      width: 640
+      height: 427
+    - file: dsc05615.webp
+      source_file: "DSC05615.JPG"
+      alt: "Snow-covered mountain rising above a dark forest"
+      width: 427
+      height: 640
+
+- id: 2026-point-reyes
+  title: "Point Reyes, 2026"
+  source_folder: "2026 Point Reyes"
+  photos:
+    - file: dsc04694.webp
+      source_file: "DSC04694.JPG"
+      alt: "A grassy coastal bluff beneath blue sky"
+      width: 427
+      height: 640
+    - file: dsc04789.webp
+      source_file: "DSC04789.JPG"
+      alt: "Waves breaking against a rocky coastline"
+      width: 427
+      height: 640
+    - file: dsc04582.webp
+      source_file: "dsc04582.jpg"
+      alt: "Seals resting on a sandy beach"
+      width: 427
+      height: 640
+    - file: dsc04639.webp
+      source_file: "dsc04639.jpg"
+      alt: "Seals on a beach beside the surf"
+      width: 427
+      height: 640
+    - file: dsc04660.webp
+      source_file: "dsc04660.jpg"
+      alt: "A seal raising its head on the beach"
+      width: 640
+      height: 427
+    - file: dsc04716.webp
+      source_file: "dsc04716.jpg"
+      alt: "White surf around coastal rocks"
+      width: 427
+      height: 640
+    - file: dsc04734.webp
+      source_file: "dsc04734.jpg"
+      alt: "A winding path on a grassy headland"
+      width: 640
+      height: 427
+    - file: dsc04738.webp
+      source_file: "dsc04738.jpg"
+      alt: "Visitors walking on a coastal path"
+      width: 427
+      height: 640
+    - file: dsc04742.webp
+      source_file: "dsc04742.jpg"
+      alt: "White surf below a grassy clifftop"
+      width: 640
+      height: 427
+    - file: dsc04750.webp
+      source_file: "dsc04750.jpg"
+      alt: "Waves along a sandy beach"
+      width: 427
+      height: 640
+    - file: dsc04770.webp
+      source_file: "dsc04770.jpg"
+      alt: "Ocean foam swirling around rocks"
+      width: 427
+      height: 640
+    - file: dsc04775.webp
+      source_file: "dsc04775.jpg"
+      alt: "A lighthouse on a rocky headland"
+      width: 427
+      height: 640
+    - file: dsc04777.webp
+      source_file: "dsc04777.jpg"
+      alt: "Waves breaking on rocks below the cliff"
+      width: 427
+      height: 640
+    - file: dsc04782.webp
+      source_file: "dsc04782.jpg"
+      alt: "Visitors above the coastal lighthouse"
+      width: 427
+      height: 640
+
+- id: 2026-rainier
+  title: "Rainier, 2026"
+  source_folder: "2026 Rainier"
+  photos:
+    - file: dsc08885.webp
+      source_file: "dsc08885.jpg"
+      alt: "A winding road through a green mountain forest"
+      width: 427
+      height: 640
+    - file: dsc08948.webp
+      source_file: "dsc08948.jpg"
+      alt: "Green mountain slopes beneath scattered clouds"
+      width: 427
+      height: 640
+    - file: dsc08975.webp
+      source_file: "dsc08975.jpg"
+      alt: "A rocky ridge above evergreen forest"
+      width: 427
+      height: 640
+    - file: dsc08981.webp
+      source_file: "dsc08981.jpg"
+      alt: "Clouds over a snowy mountain face"
+      width: 427
+      height: 640
+    - file: dsc09014.webp
+      source_file: "dsc09014.jpg"
+      alt: "A wide mountain ridge above green forest"
+      width: 640
+      height: 427
+    - file: dsc09015.webp
+      source_file: "dsc09015.jpg"
+      alt: "Snow and cloud on a mountain face"
+      width: 427
+      height: 640
+    - file: dsc09034.webp
+      source_file: "dsc09034.jpg"
+      alt: "A marmot on rocks beside a mountain trail"
+      width: 427
+      height: 640
+
+- id: 2026-redmoon
+  title: "Moon sequences, 2026"
+  source_folder: "2026 Redmoon"
+  photos:
+    - file: redmoon.webp
+      source_file: "redmoon.png"
+      alt: "A composite sequence of lunar eclipse phases against a black sky"
+      width: 427
+      height: 640
+    - file: redmoon2.webp
+      source_file: "redmoon2.png"
+      alt: "A shorter composite sequence of lunar eclipse phases"
+      width: 427
+      height: 640
+
+- id: 2025-lake-tahoe
+  title: "Lake Tahoe, 2025"
+  source_folder: "2025 Lake Tahoe"
+  photos:
+    - file: dsc03945.webp
+      source_file: "DSC03945.JPG"
+      alt: "Clear blue lake water framed by pine branches"
+      width: 427
+      height: 640
+    - file: dsc03964.webp
+      source_file: "DSC03964.JPG"
+      alt: "A rocky lakeshore beneath pine trees"
+      width: 427
+      height: 640
+    - file: dsc03976.webp
+      source_file: "DSC03976.JPG"
+      alt: "Two people sitting on lakeside boulders"
+      width: 427
+      height: 640
+    - file: dsc03977.webp
+      source_file: "DSC03977.JPG"
+      alt: "Two people looking across the lake from boulders"
+      width: 427
+      height: 640
+    - file: dsc03978.webp
+      source_file: "DSC03978.JPG"
+      alt: "A lake and distant mountains beyond dark rocks"
+      width: 427
+      height: 640
+    - file: dsc03983.webp
+      source_file: "DSC03983.JPG"
+      alt: "A person standing among rocks and trees"
+      width: 427
+      height: 640
+    - file: dsc03985.webp
+      source_file: "DSC03985.JPG"
+      alt: "Portrait of two people near the lakeshore"
+      width: 640
+      height: 427
+    - file: dsc03986.webp
+      source_file: "DSC03986.JPG"
+      alt: "Three people standing on lakeside rocks"
+      width: 640
+      height: 427
+    - file: dsc03987.webp
+      source_file: "DSC03987.JPG"
+      alt: "Three people posing beside pine trees"
+      width: 640
+      height: 427
+    - file: dsc03989.webp
+      source_file: "DSC03989.JPG"
+      alt: "Portrait of three people above the lakeshore"
+      width: 640
+      height: 427
+    - file: dsc03994.webp
+      source_file: "DSC03994.JPG"
+      alt: "A person silhouetted on a lakeside rock"
+      width: 427
+      height: 640
+    - file: dsc03995.webp
+      source_file: "DSC03995.JPG"
+      alt: "A small figure on a rocky lakeside ridge"
+      width: 427
+      height: 640
+    - file: dsc04000.webp
+      source_file: "DSC04000.JPG"
+      alt: "Snow-topped mountains across calm lake water"
+      width: 640
+      height: 427
+    - file: dsc04005.webp
+      source_file: "DSC04005.JPG"
+      alt: "People standing on a sandy lakeshore"
+      width: 427
+      height: 640
+    - file: dsc04028.webp
+      source_file: "DSC04028.JPG"
+      alt: "A wooded point reflected in blue water"
+      width: 427
+      height: 640
+    - file: dsc04064.webp
+      source_file: "DSC04064.JPG"
+      alt: "A paddleboarder on a calm lake"
+      width: 427
+      height: 640
+    - file: dsc04090.webp
+      source_file: "DSC04090.JPG"
+      alt: "Two people and a dog on the beach"
+      width: 427
+      height: 640
+    - file: dsc04093.webp
+      source_file: "DSC04093.JPG"
+      alt: "A dog at the edge of the lake"
+      width: 427
+      height: 640
+    - file: dsc04101.webp
+      source_file: "DSC04101.JPG"
+      alt: "A curving sandy beach beside still water"
+      width: 427
+      height: 640
+    - file: dsc04104.webp
+      source_file: "DSC04104.JPG"
+      alt: "A person watching a dog at the shore"
+      width: 427
+      height: 640
+    - file: dsc04107.webp
+      source_file: "DSC04107.JPG"
+      alt: "A pine-covered point beside blue lake water"
+      width: 427
+      height: 640
+    - file: dsc04113.webp
+      source_file: "DSC04113.JPG"
+      alt: "Submerged rocks visible through clear water"
+      width: 427
+      height: 640
+    - file: dsc04126.webp
+      source_file: "DSC04126.JPG"
+      alt: "People wading beside lakeside boulders"
+      width: 427
+      height: 640
+    - file: dsc04140.webp
+      source_file: "DSC04140.JPG"
+      alt: "A group sitting on lakeside boulders"
+      width: 427
+      height: 640
+    - file: dsc04141.webp
+      source_file: "DSC04141.JPG"
+      alt: "Friends posing on rocks beside the lake"
+      width: 427
+      height: 640
+    - file: dsc04142.webp
+      source_file: "DSC04142.JPG"
+      alt: "A group portrait on lakeside rocks"
+      width: 427
+      height: 640
+    - file: dsc04146.webp
+      source_file: "DSC04146.JPG"
+      alt: "Paddleboarders crossing calm blue water"
+      width: 640
+      height: 427
+
+- id: 2025-monterey
+  title: "Monterey, 2025"
+  source_folder: "2025 Monterey"
+  photos:
+    - file: cimg2068.webp
+      source_file: "CIMG2068.JPG"
+      alt: "Portrait beside a kelp forest aquarium window"
+      width: 480
+      height: 640
+    - file: cimg2069.webp
+      source_file: "CIMG2069.JPG"
+      alt: "Portrait in front of an aquarium display"
+      width: 480
+      height: 640
+    - file: cimg2070.webp
+      source_file: "CIMG2070.JPG"
+      alt: "Portrait beside a large aquarium tank"
+      width: 480
+      height: 640
+    - file: cimg2081.webp
+      source_file: "CIMG2081.JPG"
+      alt: "Portrait with fish visible behind glass"
+      width: 480
+      height: 640
+    - file: cimg2082.webp
+      source_file: "CIMG2082.JPG"
+      alt: "Portrait at a kelp forest aquarium display"
+      width: 480
+      height: 640
+    - file: cimg2090.webp
+      source_file: "CIMG2090.JPG"
+      alt: "Portrait beside a wall covered with plants"
+      width: 480
+      height: 640
+    - file: cimg2091.webp
+      source_file: "CIMG2091.JPG"
+      alt: "Portrait beside a trailing vine-covered wall"
+      width: 480
+      height: 640
+    - file: cimg2116.webp
+      source_file: "CIMG2116.JPG"
+      alt: "Portrait in a field at dusk"
+      width: 480
+      height: 640
+    - file: cimg2117.webp
+      source_file: "CIMG2117.JPG"
+      alt: "Portrait in a field beneath an evening sky"
+      width: 480
+      height: 640
+    - file: cimg2129.webp
+      source_file: "CIMG2129.JPG"
+      alt: "Night portrait beside a white fence"
+      width: 480
+      height: 640
+    - file: cimg2130.webp
+      source_file: "CIMG2130.JPG"
+      alt: "Portrait beside a fence after dark"
+      width: 480
+      height: 640
+    - file: cimg2131.webp
+      source_file: "CIMG2131.JPG"
+      alt: "Night portrait beneath the moon"
+      width: 480
+      height: 640
+    - file: cimg2133.webp
+      source_file: "CIMG2133.JPG"
+      alt: "Night portrait leaning against a fence"
+      width: 480
+      height: 640
+    - file: cimg2135.webp
+      source_file: "CIMG2135.JPG"
+      alt: "Portrait with the moon in a dark sky"
+      width: 480
+      height: 640
+    - file: cimg2136.webp
+      source_file: "CIMG2136.JPG"
+      alt: "Night portrait with a hand raised near the face"
+      width: 480
+      height: 640
+    - file: cimg2137.webp
+      source_file: "CIMG2137.JPG"
+      alt: "Portrait beside a white railing at night"
+      width: 480
+      height: 640
+    - file: cimg2138.webp
+      source_file: "CIMG2138.JPG"
+      alt: "Portrait against a dark nighttime background"
+      width: 480
+      height: 640
+    - file: cimg2155.webp
+      source_file: "CIMG2155.JPG"
+      alt: "Close portrait of two people after dark"
+      width: 480
+      height: 640
+    - file: cimg2156.webp
+      source_file: "CIMG2156.JPG"
+      alt: "Two people posing together for a close portrait"
+      width: 480
+      height: 640
+    - file: cimg2159.webp
+      source_file: "CIMG2159.JPG"
+      alt: "Close portrait of two people looking downward"
+      width: 480
+      height: 640
+    - file: cimg2161.webp
+      source_file: "CIMG2161.JPG"
+      alt: "Two people together in a nighttime portrait"
+      width: 480
+      height: 640
+    - file: dsc03220.webp
+      source_file: "dsc03220.jpg"
+      alt: "Waterfront buildings beside a calm bay"
+      width: 427
+      height: 640
+    - file: dsc03234.webp
+      source_file: "dsc03234.jpg"
+      alt: "A lighthouse framed by a windswept tree"
+      width: 427
+      height: 640
+    - file: dsc03242.webp
+      source_file: "dsc03242.jpg"
+      alt: "Close view of a red-roofed lighthouse"
+      width: 427
+      height: 640
+    - file: dsc03247.webp
+      source_file: "dsc03247.jpg"
+      alt: "A coastal lawn overlooking the sea"
+      width: 427
+      height: 640
+    - file: dsc03249.webp
+      source_file: "dsc03249.jpg"
+      alt: "A lighthouse tower beneath a gray sky"
+      width: 427
+      height: 640
+    - file: dsc03250.webp
+      source_file: "dsc03250.jpg"
+      alt: "A window in a white lighthouse building"
+      width: 427
+      height: 640
+    - file: dsc03255.webp
+      source_file: "dsc03255.jpg"
+      alt: "A grassy coastal landscape with a white fence"
+      width: 427
+      height: 640
+    - file: dsc03257.webp
+      source_file: "dsc03257.jpg"
+      alt: "An empty bench on a coastal lawn"
+      width: 427
+      height: 640
+
+- id: 2025-graduation
+  title: "Graduation portraits, 2025"
+  source_folder: "2025 grad"
+  photos:
+    - file: job-0085.webp
+      source_file: "Job_0085.jpg"
+      alt: "A graduate raising a cap beneath trees"
+      width: 480
+      height: 640
+    - file: job-0205.webp
+      source_file: "Job_0205.jpg"
+      alt: "A graduate beside library shelves"
+      width: 480
+      height: 640
+    - file: job-0074.webp
+      source_file: "job_0074.jpg"
+      alt: "A graduate holding a gown outside a building"
+      width: 480
+      height: 640
+    - file: job-0081.webp
+      source_file: "job_0081.jpg"
+      alt: "Graduation portrait holding a cap on a garden path"
+      width: 480
+      height: 640
+    - file: job-0082.webp
+      source_file: "job_0082.jpg"
+      alt: "A graduate standing in a white dress and stole"
+      width: 480
+      height: 640
+    - file: job-0083.webp
+      source_file: "job_0083.jpg"
+      alt: "Graduation portrait on a shaded path"
+      width: 480
+      height: 640
+    - file: job-0098.webp
+      source_file: "job_0098.jpg"
+      alt: "A graduate sitting on a sunny lawn"
+      width: 480
+      height: 640
+    - file: job-0099.webp
+      source_file: "job_0099.jpg"
+      alt: "A graduate seated in grass with a cap nearby"
+      width: 480
+      height: 640
+    - file: job-0101.webp
+      source_file: "job_0101.jpg"
+      alt: "Portrait of a graduate sitting on a lawn"
+      width: 480
+      height: 640
+    - file: job-0118.webp
+      source_file: "job_0118.jpg"
+      alt: "A graduate beside a large outdoor sculpture"
+      width: 480
+      height: 640
+    - file: job-0130.webp
+      source_file: "job_0130.jpg"
+      alt: "A graduate sitting beside a sculpture"
+      width: 480
+      height: 640
+    - file: job-0150.webp
+      source_file: "job_0150.jpg"
+      alt: "A graduate leaning back against an outdoor sculpture"
+      width: 480
+      height: 640
+    - file: job-0153.webp
+      source_file: "job_0153.jpg"
+      alt: "Portrait holding a cap beside a sculpture"
+      width: 480
+      height: 640
+    - file: job-0158.webp
+      source_file: "job_0158.jpg"
+      alt: "A graduate reaching toward books on a shelf"
+      width: 480
+      height: 640
+    - file: job-0165.webp
+      source_file: "job_0165.jpg"
+      alt: "Graduation portrait between library shelves"
+      width: 480
+      height: 640
+    - file: job-0171.webp
+      source_file: "job_0171.jpg"
+      alt: "A graduate looking over an open book"
+      width: 480
+      height: 640
+    - file: job-0173.webp
+      source_file: "job_0173.jpg"
+      alt: "Portrait reading a book in a library aisle"
+      width: 480
+      height: 640
+    - file: job-0176.webp
+      source_file: "job_0176.jpg"
+      alt: "A graduate holding an open book beside shelves"
+      width: 480
+      height: 640
+    - file: job-0179.webp
+      source_file: "job_0179.jpg"
+      alt: "A graduate looking down at a book"
+      width: 480
+      height: 640
+    - file: job-0181.webp
+      source_file: "job_0181.jpg"
+      alt: "A graduate reading between rows of books"
+      width: 480
+      height: 640
+    - file: job-0188.webp
+      source_file: "job_0188.jpg"
+      alt: "Portrait seen through library shelving"
+      width: 640
+      height: 480
+    - file: job-0197.webp
+      source_file: "job_0197.jpg"
+      alt: "Graduation stole hanging from a library shelf"
+      width: 480
+      height: 640
+    - file: job-0200.webp
+      source_file: "job_0200.jpg"
+      alt: "A graduate reaching toward a hanging stole"
+      width: 480
+      height: 640
+    - file: job-0202.webp
+      source_file: "job_0202.jpg"
+      alt: "Portrait beside a stole among library shelves"
+      width: 480
+      height: 640
+    - file: job-0220.webp
+      source_file: "job_0220.jpg"
+      alt: "A graduate seated beside a bright window"
+      width: 480
+      height: 640
+    - file: job-0222.webp
+      source_file: "job_0222.jpg"
+      alt: "Graduation portrait by a library window"
+      width: 480
+      height: 640
+    - file: job-0223.webp
+      source_file: "job_0223.jpg"
+      alt: "Portrait in a white dress and graduation stole"
+      width: 480
+      height: 640
+    - file: job-0231.webp
+      source_file: "job_0231.jpg"
+      alt: "A graduate standing beside a window"
+      width: 480
+      height: 640
+
+- id: 2025-nice
+  title: "Nice, 2025"
+  source_folder: "2025尼斯"
+  photos:
+    - file: dsc01598.webp
+      source_file: "DSC01598.jpeg"
+      alt: "Colorful waterfront buildings around a harbor"
+      width: 427
+      height: 640
+    - file: dsc01639.webp
+      source_file: "DSC01639.jpeg"
+      alt: "Sunlit buildings on a coastal hillside"
+      width: 640
+      height: 427
+    - file: dsc01345.webp
+      source_file: "dsc01345.jpg"
+      alt: "A curved bay viewed from above"
+      width: 427
+      height: 640
+    - file: dsc01358.webp
+      source_file: "dsc01358.jpg"
+      alt: "Houses scattered across a wooded hillside"
+      width: 427
+      height: 640
+    - file: dsc01380.webp
+      source_file: "dsc01380.jpg"
+      alt: "A clifftop terrace above blue water"
+      width: 427
+      height: 640
+    - file: dsc01381.webp
+      source_file: "dsc01381.jpg"
+      alt: "A coastal bay and hillside buildings"
+      width: 640
+      height: 427
+    - file: dsc01592.webp
+      source_file: "dsc01592.jpg"
+      alt: "A lighthouse at the end of a stone breakwater"
+      width: 427
+      height: 640
+    - file: dsc01634.webp
+      source_file: "dsc01634.jpg"
+      alt: "Moored boats below colorful buildings"
+      width: 427
+      height: 640
+    - file: dsc01668.webp
+      source_file: "dsc01668.jpg"
+      alt: "A small boat on calm sea water"
+      width: 427
+      height: 640
+    - file: dsc01745.webp
+      source_file: "dsc01745.jpg"
+      alt: "A yellow building overlooking a bay"
+      width: 427
+      height: 640
+
+- id: 2025-davis
+  title: "Davis, 2025"
+  source_folder: "2025戴维斯"
+  photos:
+    - file: job-0027.webp
+      source_file: "Job_0027.jpg"
+      alt: "Green branches against a clear blue sky"
+      width: 480
+      height: 640
+    - file: job-0274.webp
+      source_file: "Job_0274.jpg"
+      alt: "A duck standing on green grass"
+      width: 480
+      height: 640
+    - file: job-0275.webp
+      source_file: "Job_0275.jpg"
+      alt: "A duck among plants beside water"
+      width: 480
+      height: 640
+    - file: job-0288.webp
+      source_file: "Job_0288.jpg"
+      alt: "Pale feathery blossoms beneath trees"
+      width: 480
+      height: 640
+    - file: job-0290.webp
+      source_file: "Job_0290.jpg"
+      alt: "Close view of feathery flowers against blue sky"
+      width: 480
+      height: 640
+
+- id: 2025-san-francisco-sunrise
+  title: "San Francisco sunrise, 2025"
+  source_folder: "2025旧金山日出"
+  photos:
+    - file: dsc02057-copy.webp
+      source_file: "DSC02057 copy.JPG"
+      alt: "The city skyline and bay in soft dawn light"
+      width: 640
+      height: 427
+    - file: dsc02057.webp
+      source_file: "dsc02057.jpg"
+      alt: "Warm sunrise light above the city skyline"
+      width: 640
+      height: 427
+
+- id: 2024-yunnan
+  title: "Yunnan, 2024"
+  source_folder: "2024云南"
+  photos:
+    - file: dsc00468.webp
+      source_file: "DSC00468.jpg"
+      alt: "Tiled rooftops beneath a gray sky"
+      width: 427
+      height: 640
+    - file: dsc00501.webp
+      source_file: "DSC00501.jpg"
+      alt: "Fast-flowing water between dark rocks"
+      width: 427
+      height: 640
+    - file: dsc00581.webp
+      source_file: "DSC00581.jpg"
+      alt: "Striped awnings along a narrow street"
+      width: 427
+      height: 640
+    - file: dsc00583.webp
+      source_file: "DSC00583.jpg"
+      alt: "An outdoor seating area beside an old building"
+      width: 427
+      height: 640
+    - file: dsc00647.webp
+      source_file: "DSC00647.jpg"
+      alt: "A green hillside village beneath low cloud"
+      width: 427
+      height: 640
+    - file: dsc00727.webp
+      source_file: "DSC00727.jpg"
+      alt: "Mist above a dark mountain forest"
+      width: 427
+      height: 640
+    - file: dsc00775.webp
+      source_file: "DSC00775.jpg"
+      alt: "A grassy shore beside a mountain lake"
+      width: 427
+      height: 640
+    - file: dsc00798.webp
+      source_file: "DSC00798.jpg"
+      alt: "Cloud clinging to a rocky mountain peak"
+      width: 427
+      height: 640
+
+- id: 2024-japan
+  title: "Japan, 2024"
+  source_folder: "2024日本"
+  photos:
+    - file: dsc00877.webp
+      source_file: "DSC00877.jpg"
+      alt: "A waterside sculpture reflected in a pond"
+      width: 427
+      height: 640
+    - file: dsc00888.webp
+      source_file: "DSC00888.jpg"
+      alt: "A white bird among reeds"
+      width: 427
+      height: 640
+    - file: dsc00890.webp
+      source_file: "DSC00890.jpg"
+      alt: "A narrow street between low buildings"
+      width: 427
+      height: 640
+    - file: dsc00979.webp
+      source_file: "DSC00979.jpg"
+      alt: "A snowy street beside a tree at night"
+      width: 427
+      height: 640
+    - file: dsc01011.webp
+      source_file: "DSC01011.jpg"
+      alt: "A town below distant snowy mountains"
+      width: 427
+      height: 640
+    - file: dsc01036.webp
+      source_file: "DSC01036.jpg"
+      alt: "A snow-covered mountain across a lake"
+      width: 640
+      height: 427
+    - file: dsc01062.webp
+      source_file: "DSC01062.jpg"
+      alt: "A snowy lakeshore beneath distant mountains"
+      width: 427
+      height: 640
+    - file: dsc01085.webp
+      source_file: "DSC01085.jpg"
+      alt: "A red torii gate and shrine in snow"
+      width: 498
+      height: 640
+    - file: dsc01132.webp
+      source_file: "DSC01132.jpg"
+      alt: "A snow-lined street leading toward a mountain"
+      width: 427
+      height: 640
+    - file: dsc01135.webp
+      source_file: "DSC01135.jpeg"
+      alt: "People walking along a snowy shopping street"
+      width: 427
+      height: 640
+    - file: dsc01137.webp
+      source_file: "DSC01137.jpeg"
+      alt: "A storefront surrounded by snow"
+      width: 427
+      height: 640
+    - file: dsc01138.webp
+      source_file: "DSC01138.jpeg"
+      alt: "A shop entrance with bright signs"
+      width: 427
+      height: 640
+    - file: dsc01139.webp
+      source_file: "DSC01139.jpeg"
+      alt: "A snowy street crossed by overhead wires"
+      width: 427
+      height: 640
+    - file: dsc01149.webp
+      source_file: "DSC01149.jpeg"
+      alt: "Pedestrians crossing a snowy street"
+      width: 427
+      height: 640
+    - file: dsc01157.webp
+      source_file: "DSC01157.jpeg"
+      alt: "A shrine roof beneath a pale sky"
+      width: 427
+      height: 640
+    - file: dsc01169.webp
+      source_file: "DSC01169.jpeg"
+      alt: "A snowy path beneath tall trees"
+      width: 427
+      height: 640
+    - file: dsc01171.webp
+      source_file: "DSC01171.jpeg"
+      alt: "Snow resting on a stone lantern"
+      width: 427
+      height: 640
+
+- id: 2024-san-francisco
+  title: "San Francisco, 2024"
+  source_folder: "2024旧金山"
+  photos:
+    - file: img-2318.webp
+      source_file: "IMG_2318.jpeg"
+      alt: "Green hills and palm trees beneath dark clouds"
+      width: 640
+      height: 427
+    - file: img-2321.webp
+      source_file: "IMG_2321.jpeg"
+      alt: "A palm tree beside a green hillside"
+      width: 640
+      height: 427
+    - file: img-2341.webp
+      source_file: "IMG_2341.jpeg"
+      alt: "A vintage car parked on a tree-lined street"
+      width: 640
+      height: 427
+    - file: img-2342.webp
+      source_file: "IMG_2342.jpeg"
+      alt: "A brick building on a street corner"
+      width: 640
+      height: 427
+    - file: img-2370.webp
+      source_file: "IMG_2370.jpeg"
+      alt: "Clouds reflected in a puddle"
+      width: 640
+      height: 427
+    - file: img-2382.webp
+      source_file: "IMG_2382.jpeg"
+      alt: "A ferry crossing blue bay water"
+      width: 640
+      height: 427
+    - file: img-2387.webp
+      source_file: "IMG_2387.jpeg"
+      alt: "A bird flying through an arched opening"
+      width: 640
+      height: 427
+    - file: img-2397.webp
+      source_file: "IMG_2397.jpeg"
+      alt: "A waterfront pier above still water"
+      width: 640
+      height: 427
+    - file: img-2411.webp
+      source_file: "IMG_2411.jpeg"
+      alt: "A Ferris wheel against the city skyline"
+      width: 640
+      height: 427
+    - file: img-2413.webp
+      source_file: "IMG_2413.jpeg"
+      alt: "A waterfront Ferris wheel beneath streaked clouds"
+      width: 640
+      height: 427
+    - file: img-2426.webp
+      source_file: "IMG_2426.jpeg"
+      alt: "The Golden Gate Bridge beneath blue sky"
+      width: 640
+      height: 427
+    - file: img-2435.webp
+      source_file: "IMG_2435.jpeg"
+      alt: "A distant boat seen through dark structures"
+      width: 640
+      height: 427
+    - file: img-2441.webp
+      source_file: "IMG_2441.jpeg"
+      alt: "The Golden Gate Bridge across blue water"
+      width: 640
+      height: 427
+    - file: img-2443.webp
+      source_file: "IMG_2443.jpeg"
+      alt: "White waves breaking against shoreline rocks"
+      width: 640
+      height: 427
+    - file: img-2452.webp
+      source_file: "IMG_2452.jpeg"
+      alt: "A view along the Golden Gate Bridge railing"
+      width: 640
+      height: 427
+    - file: img-2473.webp
+      source_file: "IMG_2473.jpeg"
+      alt: "Leaves and branches against a blue sky"
+      width: 640
+      height: 427
+    - file: img-2486.webp
+      source_file: "IMG_2486.jpeg"
+      alt: "A stone arch beside a plant-covered building"
+      width: 640
+      height: 427
+    - file: img-2487.webp
+      source_file: "IMG_2487.jpeg"
+      alt: "Sunlit plants below a shaded window"
+      width: 640
+      height: 427
+    - file: img-2491.webp
+      source_file: "IMG_2491.jpeg"
+      alt: "Small plants against a weathered wall and window"
+      width: 640
+      height: 427
+    - file: img-2498.webp
+      source_file: "IMG_2498.jpeg"
+      alt: "Flowering vines on a pale building"
+      width: 640
+      height: 427
+    - file: img-2523.webp
+      source_file: "IMG_2523.jpeg"
+      alt: "A tree-lined street descending toward the bay"
+      width: 427
+      height: 640
+
+- id: 2024-wuhan
+  title: "Wuhan, 2024"
+  source_folder: "2024武汉"
+  photos:
+    - file: dsc00834.webp
+      source_file: "DSC00834.jpg"
+      alt: "Soft light reflected in water beneath overhanging leaves"
+      width: 427
+      height: 640
+
+- id: 2023-xinjiang
+  title: "Xinjiang, 2023"
+  source_folder: "2023新疆"
+  photos:
+    - file: 0bffd52afn7b3c7902453d2b2e9af3c9.webp
+      source_file: "0bffd52afn7b3c7902453d2b2e9af3c9.jpg"
+      alt: "Snow-covered peaks beneath a deep blue sky"
+      width: 640
+      height: 424
+    - file: 40c5fa1f5ua098fa26916595c2fe818f.webp
+      source_file: "40c5fa1f5ua098fa26916595c2fe818f.jpg"
+      alt: "Clouds above a mountain forest"
+      width: 640
+      height: 424
+    - file: 446fc0fadg2fb4f1bcfda7855bcddb24.webp
+      source_file: "446fc0fadg2fb4f1bcfda7855bcddb24.jpg"
+      alt: "Birds above a lake with mountains beyond"
+      width: 640
+      height: 424
+    - file: 5f17789f0r435e094204adbc39fd7832.webp
+      source_file: "5f17789f0r435e094204adbc39fd7832.jpg"
+      alt: "A green meadow surrounded by forest"
+      width: 640
+      height: 424
+    - file: 67c7c3fe4jfc3c94baa42e1546e93cc8.webp
+      source_file: "67c7c3fe4jfc3c94baa42e1546e93cc8.jpg"
+      alt: "A misty valley with scattered trees"
+      width: 640
+      height: 424
+    - file: 6a3aa70a8u3246085da4d9dfe9083893.webp
+      source_file: "6a3aa70a8u3246085da4d9dfe9083893.jpg"
+      alt: "Snow-covered mountains above a rocky valley"
+      width: 640
+      height: 424
+    - file: 75803bcb7q842a2bebf89f893950bb82.webp
+      source_file: "75803bcb7q842a2bebf89f893950bb82.jpg"
+      alt: "Two people sitting beside blue lake water"
+      width: 640
+      height: 424
+    - file: 81133d5bev1b4b8705b18098839fecf0.webp
+      source_file: "81133d5bev1b4b8705b18098839fecf0.jpg"
+      alt: "Close view of a jagged snowy mountain ridge"
+      width: 640
+      height: 424
+    - file: 87bed9b6fjb2346b03a30e690d1bf4fb.webp
+      source_file: "87bed9b6fjb2346b03a30e690d1bf4fb.jpg"
+      alt: "A broad valley beneath snowy peaks"
+      width: 640
+      height: 424
+    - file: 968e7c8faredae1b2b0a1b2ee4541345.webp
+      source_file: "968e7c8faredae1b2b0a1b2ee4541345.jpg"
+      alt: "Blue mountains beyond a lake"
+      width: 640
+      height: 424
+    - file: 9b108978cm421efd94664f04db55a241.webp
+      source_file: "9b108978cm421efd94664f04db55a241.jpg"
+      alt: "Snow-covered mountains above a dark valley"
+      width: 640
+      height: 424
+    - file: 9ec263b10s25245ff58bdac664582877.webp
+      source_file: "9ec263b10s25245ff58bdac664582877.jpg"
+      alt: "Distant snowy peaks beyond a hillside"
+      width: 640
+      height: 424
+    - file: d0e83291as16b984c1b4be261b0e69e6.webp
+      source_file: "d0e83291as16b984c1b4be261b0e69e6.jpg"
+      alt: "A snow-covered ridge beneath a clear sky"
+      width: 640
+      height: 424
+    - file: d10c533f5u2771ce64abed14579f0bd3.webp
+      source_file: "d10c533f5u2771ce64abed14579f0bd3.jpg"
+      alt: "A person leaning beside sunlit water"
+      width: 640
+      height: 424
+    - file: de0e6d624ie9da244f91d624aa3e7333.webp
+      source_file: "de0e6d624ie9da244f91d624aa3e7333.jpg"
+      alt: "White tents on a grassy plain beneath mountains"
+      width: 640
+      height: 424
+    - file: e377e8c46m2331967a60228dbbdad177.webp
+      source_file: "e377e8c46m2331967a60228dbbdad177.jpg"
+      alt: "A green hillside sloping into a valley"
+      width: 640
+      height: 417
+    - file: ecb072a03k5774c97a69fc38caaf7561.webp
+      source_file: "ecb072a03k5774c97a69fc38caaf7561.jpg"
+      alt: "A green valley between forested slopes"
+      width: 640
+      height: 424
+    - file: fbb058dffv90dbc240e4f97b99514b0b.webp
+      source_file: "fbb058dffv90dbc240e4f97b99514b0b.jpg"
+      alt: "A steep grassy hillside beside a rocky ravine"
+      width: 640
+      height: 424
+
+- id: 2023-san-francisco
+  title: "San Francisco, 2023"
+  source_folder: "2023旧金山"
+  photos:
+    - file: img-2135.webp
+      source_file: "IMG_2135.jpg"
+      alt: "City rooftops on a sunlit hillside"
+      width: 640
+      height: 425
+    - file: img-2159.webp
+      source_file: "IMG_2159.jpg"
+      alt: "A white Ferris wheel against blue sky"
+      width: 640
+      height: 427
+    - file: img-2177.webp
+      source_file: "IMG_2177.jpg"
+      alt: "Rail tracks framed by a large arch"
+      width: 640
+      height: 427
+    - file: img-2183.webp
+      source_file: "IMG_2183.jpg"
+      alt: "City skyline beneath scattered clouds"
+      width: 640
+      height: 427
+    - file: img-2187.webp
+      source_file: "IMG_2187.jpg"
+      alt: "A distant city skyline across blue water"
+      width: 640
+      height: 427
+    - file: img-2193.webp
+      source_file: "IMG_2193.jpg"
+      alt: "Waterfront buildings above a quiet pier"
+      width: 640
+      height: 427
+    - file: img-2204.webp
+      source_file: "IMG_2204.jpg"
+      alt: "A tower above low city buildings"
+      width: 640
+      height: 427
+    - file: img-2209.webp
+      source_file: "IMG_2209.jpg"
+      alt: "A street leading toward a bridge at sunset"
+      width: 640
+      height: 427
+    - file: img-2241.webp
+      source_file: "IMG_2241.jpg"
+      alt: "A white sculpted bust in a museum gallery"
+      width: 640
+      height: 427
+    - file: img-2245.webp
+      source_file: "IMG_2245.jpg"
+      alt: "A seated figure in a museum sculpture"
+      width: 640
+      height: 427
+    - file: img-2247.webp
+      source_file: "IMG_2247.jpg"
+      alt: "Sculptures viewed through museum doorways"
+      width: 640
+      height: 427
+    - file: img-2259.webp
+      source_file: "IMG_2259.jpg"
+      alt: "The Golden Gate Bridge beneath evening clouds"
+      width: 640
+      height: 427
+    - file: img-2264.webp
+      source_file: "IMG_2264.jpg"
+      alt: "A bridge framed by dark trees"
+      width: 640
+      height: 427
+    - file: img-2283.webp
+      source_file: "IMG_2283.jpg"
+      alt: "Sunlight breaking through clouds above the coast"
+      width: 640
+      height: 427
+    - file: img-2294.webp
+      source_file: "IMG_2294.jpg"
+      alt: "Waves and rocks beneath a cloudy sky"
+      width: 640
+      height: 427
+    - file: img-2303.webp
+      source_file: "IMG_2303.jpg"
+      alt: "Waves washing around dark shoreline rocks"
+      width: 640
+      height: 427
+    - file: img-2308.webp
+      source_file: "IMG_2308.jpg"
+      alt: "Warm light along the edges of evening clouds"
+      width: 640
+      height: 427
