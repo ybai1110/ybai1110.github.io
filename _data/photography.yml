@@ -1,5 +1,6 @@
 # Collections and source filenames correspond to the supplied local photo folders.
 # Edit alt text here and add an optional caption to any photo.
+# Photos render only when both the full image and thumbnail exist.
 
 - id: 2026-banff
   title: "Banff, 2026"
@@ -100,11 +101,6 @@
       alt: "Seals resting on a sandy beach"
       width: 427
       height: 640
-    - file: dsc04639.webp
-      source_file: "dsc04639.jpg"
-      alt: "Seals on a beach beside the surf"
-      width: 427
-      height: 640
     - file: dsc04660.webp
       source_file: "dsc04660.jpg"
       alt: "A seal raising its head on the beach"
@@ -196,21 +192,6 @@
       width: 427
       height: 640
 
-- id: 2026-redmoon
-  title: "Moon sequences, 2026"
-  source_folder: "2026 Redmoon"
-  photos:
-    - file: redmoon.webp
-      source_file: "redmoon.png"
-      alt: "A composite sequence of lunar eclipse phases against a black sky"
-      width: 427
-      height: 640
-    - file: redmoon2.webp
-      source_file: "redmoon2.png"
-      alt: "A shorter composite sequence of lunar eclipse phases"
-      width: 427
-      height: 640
-
 - id: 2025-lake-tahoe
   title: "Lake Tahoe, 2025"
   source_folder: "2025 Lake Tahoe"
@@ -220,51 +201,11 @@
       alt: "Clear blue lake water framed by pine branches"
       width: 427
       height: 640
-    - file: dsc03964.webp
-      source_file: "DSC03964.JPG"
-      alt: "A rocky lakeshore beneath pine trees"
-      width: 427
-      height: 640
-    - file: dsc03976.webp
-      source_file: "DSC03976.JPG"
-      alt: "Two people sitting on lakeside boulders"
-      width: 427
-      height: 640
-    - file: dsc03977.webp
-      source_file: "DSC03977.JPG"
-      alt: "Two people looking across the lake from boulders"
-      width: 427
-      height: 640
     - file: dsc03978.webp
       source_file: "DSC03978.JPG"
       alt: "A lake and distant mountains beyond dark rocks"
       width: 427
       height: 640
-    - file: dsc03983.webp
-      source_file: "DSC03983.JPG"
-      alt: "A person standing among rocks and trees"
-      width: 427
-      height: 640
-    - file: dsc03985.webp
-      source_file: "DSC03985.JPG"
-      alt: "Portrait of two people near the lakeshore"
-      width: 640
-      height: 427
-    - file: dsc03986.webp
-      source_file: "DSC03986.JPG"
-      alt: "Three people standing on lakeside rocks"
-      width: 640
-      height: 427
-    - file: dsc03987.webp
-      source_file: "DSC03987.JPG"
-      alt: "Three people posing beside pine trees"
-      width: 640
-      height: 427
-    - file: dsc03989.webp
-      source_file: "DSC03989.JPG"
-      alt: "Portrait of three people above the lakeshore"
-      width: 640
-      height: 427
     - file: dsc03994.webp
       source_file: "DSC03994.JPG"
       alt: "A person silhouetted on a lakeside rock"
@@ -280,11 +221,6 @@
       alt: "Snow-topped mountains across calm lake water"
       width: 640
       height: 427
-    - file: dsc04005.webp
-      source_file: "DSC04005.JPG"
-      alt: "People standing on a sandy lakeshore"
-      width: 427
-      height: 640
     - file: dsc04028.webp
       source_file: "DSC04028.JPG"
       alt: "A wooded point reflected in blue water"
@@ -330,21 +266,6 @@
       alt: "People wading beside lakeside boulders"
       width: 427
       height: 640
-    - file: dsc04140.webp
-      source_file: "DSC04140.JPG"
-      alt: "A group sitting on lakeside boulders"
-      width: 427
-      height: 640
-    - file: dsc04141.webp
-      source_file: "DSC04141.JPG"
-      alt: "Friends posing on rocks beside the lake"
-      width: 427
-      height: 640
-    - file: dsc04142.webp
-      source_file: "DSC04142.JPG"
-      alt: "A group portrait on lakeside rocks"
-      width: 427
-      height: 640
     - file: dsc04146.webp
       source_file: "DSC04146.JPG"
       alt: "Paddleboarders crossing calm blue water"
@@ -355,111 +276,6 @@
   title: "Monterey, 2025"
   source_folder: "2025 Monterey"
   photos:
-    - file: cimg2068.webp
-      source_file: "CIMG2068.JPG"
-      alt: "Portrait beside a kelp forest aquarium window"
-      width: 480
-      height: 640
-    - file: cimg2069.webp
-      source_file: "CIMG2069.JPG"
-      alt: "Portrait in front of an aquarium display"
-      width: 480
-      height: 640
-    - file: cimg2070.webp
-      source_file: "CIMG2070.JPG"
-      alt: "Portrait beside a large aquarium tank"
-      width: 480
-      height: 640
-    - file: cimg2081.webp
-      source_file: "CIMG2081.JPG"
-      alt: "Portrait with fish visible behind glass"
-      width: 480
-      height: 640
-    - file: cimg2082.webp
-      source_file: "CIMG2082.JPG"
-      alt: "Portrait at a kelp forest aquarium display"
-      width: 480
-      height: 640
-    - file: cimg2090.webp
-      source_file: "CIMG2090.JPG"
-      alt: "Portrait beside a wall covered with plants"
-      width: 480
-      height: 640
-    - file: cimg2091.webp
-      source_file: "CIMG2091.JPG"
-      alt: "Portrait beside a trailing vine-covered wall"
-      width: 480
-      height: 640
-    - file: cimg2116.webp
-      source_file: "CIMG2116.JPG"
-      alt: "Portrait in a field at dusk"
-      width: 480
-      height: 640
-    - file: cimg2117.webp
-      source_file: "CIMG2117.JPG"
-      alt: "Portrait in a field beneath an evening sky"
-      width: 480
-      height: 640
-    - file: cimg2129.webp
-      source_file: "CIMG2129.JPG"
-      alt: "Night portrait beside a white fence"
-      width: 480
-      height: 640
-    - file: cimg2130.webp
-      source_file: "CIMG2130.JPG"
-      alt: "Portrait beside a fence after dark"
-      width: 480
-      height: 640
-    - file: cimg2131.webp
-      source_file: "CIMG2131.JPG"
-      alt: "Night portrait beneath the moon"
-      width: 480
-      height: 640
-    - file: cimg2133.webp
-      source_file: "CIMG2133.JPG"
-      alt: "Night portrait leaning against a fence"
-      width: 480
-      height: 640
-    - file: cimg2135.webp
-      source_file: "CIMG2135.JPG"
-      alt: "Portrait with the moon in a dark sky"
-      width: 480
-      height: 640
-    - file: cimg2136.webp
-      source_file: "CIMG2136.JPG"
-      alt: "Night portrait with a hand raised near the face"
-      width: 480
-      height: 640
-    - file: cimg2137.webp
-      source_file: "CIMG2137.JPG"
-      alt: "Portrait beside a white railing at night"
-      width: 480
-      height: 640
-    - file: cimg2138.webp
-      source_file: "CIMG2138.JPG"
-      alt: "Portrait against a dark nighttime background"
-      width: 480
-      height: 640
-    - file: cimg2155.webp
-      source_file: "CIMG2155.JPG"
-      alt: "Close portrait of two people after dark"
-      width: 480
-      height: 640
-    - file: cimg2156.webp
-      source_file: "CIMG2156.JPG"
-      alt: "Two people posing together for a close portrait"
-      width: 480
-      height: 640
-    - file: cimg2159.webp
-      source_file: "CIMG2159.JPG"
-      alt: "Close portrait of two people looking downward"
-      width: 480
-      height: 640
-    - file: cimg2161.webp
-      source_file: "CIMG2161.JPG"
-      alt: "Two people together in a nighttime portrait"
-      width: 480
-      height: 640
     - file: dsc03220.webp
       source_file: "dsc03220.jpg"
       alt: "Waterfront buildings beside a calm bay"
@@ -843,16 +659,6 @@
     - file: img-2523.webp
       source_file: "IMG_2523.jpeg"
       alt: "A tree-lined street descending toward the bay"
-      width: 427
-      height: 640
-
-- id: 2024-wuhan
-  title: "Wuhan, 2024"
-  source_folder: "2024武汉"
-  photos:
-    - file: dsc00834.webp
-      source_file: "DSC00834.jpg"
-      alt: "Soft light reflected in water beneath overhanging leaves"
       width: 427
       height: 640
 
