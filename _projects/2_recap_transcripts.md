@@ -2,12 +2,20 @@
 layout: page
 title: Federal Court Transcript Corpus
 description: Reconstructing courtroom dialogue and speaker roles from the RECAP archive.
-# img: assets/img/recap_transcripts.webp
+img: assets/img/projects/recap-system-overview.svg
 importance: 2
 category: research
 ---
 
 As a research assistant in the Linguistic Mechanisms Lab at UC Davis, advised by Prof. Rob Voigt, I build data pipelines for studying dialogue in U.S. federal court transcripts.
+
+{% include figure.liquid path=page.img alt="RECAP pipeline from CourtListener acquisition through transcript parsing and validation to research artifacts" caption="System overview: acquisition, dataset building and validation, and downstream research." class="img-fluid rounded" avoid_scaling=true zoomable=true %}
+
+[Open the full-size system overview]({{ page.img | relative_url }}).
+
+### Pipeline structure
+
+The workflow separates CourtListener acquisition from local dataset builds and downstream analysis. Builds combine paired transcript text and docket metadata, then validate structured records before export.
 
 ### Corpus and speaker attribution
 

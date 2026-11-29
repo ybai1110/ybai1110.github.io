@@ -1,0 +1,137 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1120" viewBox="0 0 1680 1120" role="img" aria-labelledby="title description">
+  <title id="title">From court records to research-ready data</title>
+  <desc id="description">Separate CourtListener acquisition supplies paired local inputs. CLI orchestration parses and attributes new records, validates exports, and writes fresh run artifacts for research. Optional identity evidence enters only through configured interfaces.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#61758A" />
+    </marker>
+  </defs>
+  <rect width="1680" height="1120" fill="#FFFFFF" />
+  <rect x="60" y="50" width="44" height="5" rx="2" fill="#297F72" />
+  <text x="120" y="60" fill="#52657A" font-size="13" font-weight="700" font-family="Arial, Helvetica, sans-serif">01 / SYSTEM OVERVIEW</text>
+  <text x="60" y="120" fill="#172B44" font-size="40" font-weight="700" font-family="Arial, Helvetica, sans-serif">From court records to research-ready data</text>
+  <text x="60" y="156" fill="#52657A" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">A source-traceable, file-based Python pipeline for attributed U.S. court transcripts.</text>
+  <rect x="40" y="190" width="400" height="720" rx="16" fill="#F8FAFC" />
+  <text x="60" y="220" fill="#52657A" font-size="13" font-weight="700" font-family="Arial, Helvetica, sans-serif">ACQUIRE AND ORGANIZE</text>
+  <rect x="570" y="190" width="540" height="720" rx="16" fill="#F8FAFC" />
+  <text x="590" y="220" fill="#52657A" font-size="13" font-weight="700" font-family="Arial, Helvetica, sans-serif">BUILD AND VERIFY</text>
+  <rect x="1240" y="190" width="400" height="720" rx="16" fill="#F8FAFC" />
+  <text x="1260" y="220" fill="#52657A" font-size="13" font-weight="700" font-family="Arial, Helvetica, sans-serif">RETAIN AND ANALYZE</text>
+  <path d="M 240 390 L 240 450" fill="none" stroke="#61758A" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)" data-model-id="courtlistener__acquisition">
+    <title>courtlistener to acquisition</title>
+  </path>
+  <path d="M 240 600 L 240 700" fill="none" stroke="#61758A" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)" data-model-id="acquisition__source_pairs">
+    <title>Organize paired inputs</title>
+  </path>
+  <text x="100" y="655" fill="#52657A" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">Organize paired inputs</text>
+  <path d="M 420 775 L 500 775 L 500 530 L 590 530" fill="none" stroke="#61758A" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)" data-model-id="source_pairs__pipeline">
+    <title>source_pairs to pipeline</title>
+  </path>
+  <path d="M 840 360 L 840 430" fill="none" stroke="#61758A" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)" data-model-id="cli__pipeline">
+    <title>build</title>
+  </path>
+  <text x="855" y="400" fill="#52657A" font-size="14" font-weight="400" font-family="Arial, Helvetica, sans-serif">build</text>
+  <path d="M 840 630 L 840 720" fill="none" stroke="#61758A" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)" data-model-id="pipeline__checks">
+    <title>pipeline to checks</title>
+  </path>
+  <path d="M 1090 795 L 1170 795 L 1170 555 L 1260 555" fill="none" stroke="#61758A" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)" data-model-id="checks__run">
+    <title>checks to run</title>
+  </path>
+  <path d="M 1260 305 L 1170 305 L 1170 470 L 1090 470" fill="none" stroke="#61758A" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)" data-model-id="identity__pipeline" stroke-dasharray="7 5">
+    <title>identity to pipeline</title>
+  </path>
+  <path d="M 1440 660 L 1440 750" fill="none" stroke="#61758A" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)" data-model-id="run__research" stroke-dasharray="7 5">
+    <title>run to research</title>
+  </path>
+  <g data-model-id="courtlistener">
+    <title>CourtListener / RECAP. Court records and docket metadata External acquisition source</title>
+    <rect x="60" y="250" width="360" height="140" rx="12" fill="#F2F5F8" stroke="#8798A9" stroke-width="1.4" />
+    <text x="80" y="285" fill="#172B44" font-size="21" font-weight="700" font-family="Arial, Helvetica, sans-serif">CourtListener / RECAP</text>
+    <text x="80" y="315" fill="#52657A" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Court records and docket metadata</text>
+    <text x="80" y="340" fill="#52657A" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">External acquisition source</text>
+    <text x="80" y="372" fill="#52657A" font-size="12" font-weight="400" font-family="Menlo, Consolas, monospace">CourtListener API</text>
+  </g>
+  <g data-model-id="acquisition">
+    <title>Acquisition scripts. Search dockets; fetch text + metadata Separate from dataset builds</title>
+    <rect x="60" y="450" width="360" height="150" rx="12" fill="#F2F5F8" stroke="#8798A9" stroke-width="1.4" />
+    <text x="80" y="485" fill="#172B44" font-size="21" font-weight="700" font-family="Arial, Helvetica, sans-serif">Acquisition scripts</text>
+    <text x="80" y="515" fill="#52657A" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Search dockets; fetch text + metadata</text>
+    <text x="80" y="540" fill="#52657A" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Separate from dataset builds</text>
+    <text x="80" y="582" fill="#52657A" font-size="12" font-weight="400" font-family="Menlo, Consolas, monospace">data_extraction/</text>
+  </g>
+  <g data-model-id="source_pairs">
+    <title>Paired local inputs. Transcript .txt + metadata .json Organized by court and document</title>
+    <rect x="60" y="700" width="360" height="150" rx="12" fill="#EAF6F2" stroke="#559E8B" stroke-width="1.4" />
+    <text x="80" y="735" fill="#172B44" font-size="21" font-weight="700" font-family="Arial, Helvetica, sans-serif">Paired local inputs</text>
+    <text x="80" y="765" fill="#52657A" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Transcript .txt + metadata .json</text>
+    <text x="80" y="790" fill="#52657A" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Organized by court and document</text>
+    <text x="80" y="832" fill="#52657A" font-size="12" font-weight="400" font-family="Menlo, Consolas, monospace">local_data_new/&lt;court&gt;/</text>
+  </g>
+  <g data-model-id="cli">
+    <title>Package commands. recap build  /  recap parse</title>
+    <rect x="590" y="250" width="500" height="110" rx="12" fill="#EDF3FC" stroke="#7194C7" stroke-width="1.4" />
+    <text x="610" y="285" fill="#172B44" font-size="21" font-weight="700" font-family="Arial, Helvetica, sans-serif">Package commands</text>
+    <text x="610" y="315" fill="#52657A" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">recap build  /  recap parse</text>
+    <text x="610" y="342" fill="#52657A" font-size="12" font-weight="400" font-family="Menlo, Consolas, monospace">command_line.py</text>
+  </g>
+  <g data-model-id="pipeline">
+    <title>Dataset orchestration. Snapshot and freeze source membership Parse + integrate metadata and ownership Witness → examiner / functions → judicial</title>
+    <rect x="590" y="430" width="500" height="200" rx="12" fill="#EDF3FC" stroke="#7194C7" stroke-width="1.4" />
+    <text x="610" y="465" fill="#172B44" font-size="21" font-weight="700" font-family="Arial, Helvetica, sans-serif">Dataset orchestration</text>
+    <text x="610" y="495" fill="#52657A" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Snapshot and freeze source membership</text>
+    <text x="610" y="520" fill="#52657A" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Parse + integrate metadata and ownership</text>
+    <text x="610" y="545" fill="#52657A" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Witness → examiner / functions → judicial</text>
+    <text x="610" y="593" fill="#52657A" font-size="12" font-weight="400" font-family="Menlo, Consolas, monospace">dataset_pipeline.py</text>
+    <text x="610" y="612" fill="#52657A" font-size="12" font-weight="400" font-family="Menlo, Consolas, monospace">parsing/  metadata/  attribution/</text>
+  </g>
+  <g data-model-id="checks">
+    <title>Validation and receipts. Schema + stage-change + reference checks Independent audit-cell comparison Clean projection requires passed receipts</title>
+    <rect x="590" y="720" width="500" height="150" rx="12" fill="#F2EFF9" stroke="#9580BB" stroke-width="1.4" />
+    <text x="610" y="755" fill="#172B44" font-size="21" font-weight="700" font-family="Arial, Helvetica, sans-serif">Validation and receipts</text>
+    <text x="610" y="785" fill="#52657A" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Schema + stage-change + reference checks</text>
+    <text x="610" y="810" fill="#52657A" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Independent audit-cell comparison</text>
+    <text x="610" y="835" fill="#52657A" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Clean projection requires passed receipts</text>
+    <text x="610" y="852" fill="#52657A" font-size="12" font-weight="400" font-family="Menlo, Consolas, monospace">validation/  export/clean_export.py</text>
+  </g>
+  <g data-model-id="identity">
+    <title>Optional identity evidence. Configured bridge or supplied events</title>
+    <rect x="1260" y="250" width="360" height="110" rx="12" fill="#FFF5E5" stroke="#CAA05A" stroke-width="1.4" />
+    <text x="1280" y="285" fill="#172B44" font-size="21" font-weight="700" font-family="Arial, Helvetica, sans-serif">Optional identity evidence</text>
+    <text x="1280" y="315" fill="#52657A" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Configured bridge or supplied events</text>
+    <text x="1280" y="342" fill="#52657A" font-size="12" font-weight="400" font-family="Menlo, Consolas, monospace">See witness_identity.svg</text>
+  </g>
+  <g data-model-id="run">
+    <title>Fresh run artifacts. Nested records · schema 2.4 Audit / clean Parquet · 60 / 24 cols Frozen inputs, manifests and receipts</title>
+    <rect x="1260" y="450" width="360" height="210" rx="12" fill="#EAF6F2" stroke="#559E8B" stroke-width="1.4" />
+    <text x="1280" y="485" fill="#172B44" font-size="21" font-weight="700" font-family="Arial, Helvetica, sans-serif">Fresh run artifacts</text>
+    <text x="1280" y="515" fill="#52657A" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Nested records · schema 2.4</text>
+    <text x="1280" y="540" fill="#52657A" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Audit / clean Parquet · 60 / 24 cols</text>
+    <text x="1280" y="565" fill="#52657A" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Frozen inputs, manifests and receipts</text>
+    <text x="1280" y="623" fill="#52657A" font-size="12" font-weight="400" font-family="Menlo, Consolas, monospace">artifacts/dataset_runs/&lt;run&gt;/</text>
+    <text x="1280" y="642" fill="#52657A" font-size="12" font-weight="400" font-family="Menlo, Consolas, monospace">dataset_records.jsonl</text>
+  </g>
+  <g data-model-id="research">
+    <title>Research and analysis. Statistics, source audits; optional separate interruption-export command</title>
+    <rect x="1260" y="750" width="360" height="140" rx="12" fill="#F2F5F8" stroke="#8798A9" stroke-width="1.4" />
+    <text x="1280" y="785" fill="#172B44" font-size="21" font-weight="700" font-family="Arial, Helvetica, sans-serif">Research and analysis</text>
+    <text x="1280" y="815" fill="#52657A" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">Statistics, source audits; optional</text>
+    <text x="1280" y="840" fill="#52657A" font-size="18" font-weight="400" font-family="Arial, Helvetica, sans-serif">separate interruption-export command</text>
+    <text x="1280" y="872" fill="#52657A" font-size="12" font-weight="400" font-family="Menlo, Consolas, monospace">analysis/  export/interruption_export.py</text>
+  </g>
+  <text x="60" y="950" fill="#52657A" font-size="17" font-weight="400" font-family="Arial, Helvetica, sans-serif">Scope: maintained package, separate acquisition, and downstream research workflows.</text>
+  <text x="60" y="980" fill="#52657A" font-size="17" font-weight="400" font-family="Arial, Helvetica, sans-serif">Ordinary builds use deterministic rules. New runs are not automatically promoted to the accepted delivery.</text>
+  <rect x="60" y="1038" width="14" height="14" rx="3" fill="#F2F5F8" stroke="#8798A9" />
+  <text x="84" y="1050" fill="#52657A" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">Source / artifact</text>
+  <rect x="280" y="1038" width="14" height="14" rx="3" fill="#EDF3FC" stroke="#7194C7" />
+  <text x="304" y="1050" fill="#52657A" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">Core processing</text>
+  <rect x="500" y="1038" width="14" height="14" rx="3" fill="#EAF6F2" stroke="#559E8B" />
+  <text x="524" y="1050" fill="#52657A" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">Evidence / data</text>
+  <rect x="720" y="1038" width="14" height="14" rx="3" fill="#F2EFF9" stroke="#9580BB" />
+  <text x="744" y="1050" fill="#52657A" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">Validation gate</text>
+  <rect x="940" y="1038" width="14" height="14" rx="3" fill="#FFF5E5" stroke="#CAA05A" />
+  <text x="964" y="1050" fill="#52657A" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">Optional path</text>
+  <path d="M 1160 1045 L 1195 1045" fill="none" stroke="#61758A" stroke-width="1.8" stroke-dasharray="7 5" />
+  <text x="1205" y="1050" fill="#52657A" font-size="13" font-weight="400" font-family="Arial, Helvetica, sans-serif">Optional / conditional</text>
+  <text x="60" y="1095" fill="#52657A" font-size="12" font-weight="400" font-family="Arial, Helvetica, sans-serif">RECAP TRANSCRIPTS  /  Current working-tree architecture  /  29 NOV 2026  /  Source references in the adjacent IR files</text>
+</svg>

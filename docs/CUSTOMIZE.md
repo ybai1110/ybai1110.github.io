@@ -504,7 +504,7 @@ gem "al_folio_core", path: "../al-folio-core"
 
 ## Creating new blog posts
 
-To create a new blog post, you can add a new Markdown file in the [\_posts](../_posts/) directory, which is the [default location for posts in Jekyll](https://jekyllrb.com/docs/posts/). The [name of the file must follow](https://jekyllrb.com/docs/posts/#creating-posts) the format `YYYY-MM-DD-title.md`. The easiest way to do this is to copy an existing blog post and modify it. Note that some blog posts have optional fields in the [frontmatter](https://jekyllrb.com/docs/front-matter/) that are used to enable specific behaviors or functions.
+To create a new blog post, you can add a new Markdown file in the `_posts/` directory, which is the [default location for posts in Jekyll](https://jekyllrb.com/docs/posts/). The [name of the file must follow](https://jekyllrb.com/docs/posts/#creating-posts) the format `YYYY-MM-DD-title.md`. The easiest way to do this is to copy an existing blog post and modify it. Note that some blog posts have optional fields in the [frontmatter](https://jekyllrb.com/docs/front-matter/) that are used to enable specific behaviors or functions.
 
 If you want to create blog posts that are not ready to be published, but you want to track it with git, you can create a [\_drafts](https://jekyllrb.com/docs/posts/#drafts) directory and store them there.
 
@@ -516,7 +516,7 @@ You can create new projects by adding new Markdown files in the [\_projects](../
 
 ## Adding some news
 
-You can add news in the about page by adding new Markdown files in the [\_news](../_news/) directory. There are currently two types of news: inline news and news with a link. News with a link take you to a new page while inline news are displayed directly in the about page. The easiest way to create yours is to copy an existing news and modify it.
+You can add news in the about page by adding new Markdown files in the `_news/` directory. There are currently two types of news: inline news and news with a link. News with a link take you to a new page while inline news are displayed directly in the about page. The easiest way to create yours is to copy an existing news and modify it.
 
 ## Adding Collections
 
@@ -562,7 +562,7 @@ To create a new collection, follow these steps. We will create a `courses` colle
 
 3. **Create a landing page for your collection**
 
-   Add a Markdown file in `_pages/` (e.g., `courses.md`) that will serve as the main page for your collection. You can use [\_pages/projects.md](../_pages/projects.md) or [\_pages/books.md](../_pages/books.md) as a template and adapt it for your needs.
+   Add a Markdown file in `_pages/` (e.g., `courses.md`) that will serve as the main page for your collection. You can use [\_pages/projects.md](../_pages/projects.md) or `_pages/books.md` as a template and adapt it for your needs.
 
    In your landing page, access your collection using the `site.COLLECTION_NAME` variable:
 
@@ -577,7 +577,7 @@ To create a new collection, follow these steps. We will create a `courses` colle
 
 4. **Add a navigation link to your collection page**
 
-   Update [\_pages/dropdown.md](../_pages/dropdown.md) or the navigation configuration of your page. In the frontmatter of your collection landing page (e.g., `_pages/courses.md`), add:
+   Update `_pages/dropdown.md` or the navigation configuration of your page. In the frontmatter of your collection landing page (e.g., `_pages/courses.md`), add:
 
    ```yaml
    nav: true
@@ -1319,9 +1319,9 @@ Here is a list of the main components that you may want to delete, and how to do
 
 To remove the blog, you have to:
 
-- delete [\_posts](../_posts/) directory
-- delete blog page [\_pages/blog.md](../_pages/blog.md)
-- remove reference to blog page in our [\_pages/dropdown.md](../_pages/dropdown.md)
+- delete `_posts/` directory
+- delete blog page `_pages/blog.md`
+- remove reference to blog page in our `_pages/dropdown.md`
 - remove the `latest_posts` part in [\_pages/about.md](../_pages/about.md)
 - remove the `Blog` section in the [\_config.yml](../_config.yml) file and the related parts, like the `jekyll-archives`
 
@@ -1337,7 +1337,7 @@ You can also:
 
 To remove the news section, you can:
 
-- delete the [\_news](../_news/) directory
+- delete the `_news/` directory
 - remove/disable the announcements block in [\_pages/about.md](../_pages/about.md) (news include runtime is gem-owned in `v1.x`)
 - remove the `announcements` part in [\_pages/about.md](../_pages/about.md)
 - remove the news part in the `Collections` section in the [\_config.yml](../_config.yml) file
@@ -1348,7 +1348,7 @@ To remove the projects, you can:
 
 - delete the [\_projects](../_projects/) directory
 - delete the projects page [\_pages/projects.md](../_pages/projects.md)
-- remove reference to projects page in our [\_pages/dropdown.md](../_pages/dropdown.md)
+- remove reference to projects page in our `_pages/dropdown.md`
 - remove projects part in the `Collections` section in the [\_config.yml](../_config.yml) file
 
 You can also:
@@ -1361,7 +1361,7 @@ To remove the publications, you can:
 
 - delete the [\_bibliography](../_bibliography/) directory
 - delete the publications page [\_pages/publications.md](../_pages/publications.md)
-- remove reference to publications page in our [\_pages/dropdown.md](../_pages/dropdown.md)
+- remove reference to publications page in our `_pages/dropdown.md`
 - remove `Jekyll Scholar` section in the [\_config.yml](../_config.yml) file
 
 You can also:
@@ -1375,7 +1375,7 @@ You can also:
 
 To remove the repositories, you can:
 
-- delete the repositories page [\_pages/repositories.md](../_pages/repositories.md)
+- delete the repositories page `_pages/repositories.md`
 - in `v1.x`, repository rendering includes are gem-owned and not present as starter-local files to delete
 
 ### You can also remove pages through commenting out front-matter blocks

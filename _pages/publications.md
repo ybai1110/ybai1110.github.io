@@ -7,7 +7,7 @@ nav: true
 nav_order: 3
 ---
 
-The negation poster abstract has been accepted for a BUCLD 51 remote poster. Related manuscripts are in preparation. The transcript entry uses its working project title.
+The negation poster abstract has been accepted for a BUCLD 51 remote poster. Related manuscripts are in preparation. My [RECAP transcript research]({{ '/projects/2_recap_transcripts/' | relative_url }}) is documented under Projects.
 
 {% include bib_search.liquid %}
 
