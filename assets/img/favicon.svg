@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">YB</title>
+  <rect width="64" height="64" rx="12" fill="#f4f4f5" />
+  <g fill="none" stroke="#27272a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 19 22 32 32 19M22 32v13" />
+    <path d="M39 19v26h7a6.5 6.5 0 0 0 0-13h-7m0-13h6a6.5 6.5 0 0 1 0 13" />
+  </g>
+</svg>
