@@ -9,6 +9,8 @@ images:
   lightbox2: true
 ---
 
+<link rel="stylesheet" href="{{ '/assets/css/photography-lightbox.css' | relative_url }}">
+
 Photographs from my travels and everyday life. Select a photograph to open the full image, then use the arrows to browse its collection.
 
 {% assign gallery_navigation = "" %}

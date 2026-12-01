@@ -9,7 +9,7 @@ category: research
 
 In the Language Logic Learning Lab at UC Davis, advised by Prof. Masoud Jasbi, I study how children acquire negation in English, Spanish, French, Mandarin Chinese, German, and Japanese.
 
-{% include figure.liquid path=page.img alt="BUCLD 51 poster: Onset Age of Production for Negation Words Across Six Languages" caption="BUCLD 51 remote poster; abstract accepted. Select the image to inspect the poster." class="img-fluid rounded" avoid_scaling=true zoomable=true %}
+{% include figure.liquid path=page.img alt="BUCLD 51 poster: Onset Age of Production for Negation Words Across Six Languages" caption="BUCLD 51 remote poster; abstract accepted." class="img-fluid rounded" avoid_scaling=true zoomable=true %}
 
 [Open the full-size poster]({{ page.img | relative_url }}).
 

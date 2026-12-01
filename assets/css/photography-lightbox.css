@@ -1,0 +1,34 @@
+/* Keep the adapter's labeled buttons and draw arrows independently of the font. */
+.al-lightbox-overlay .al-lightbox-nav {
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  background: #202124;
+  color: #fff;
+  font-size: 0;
+}
+
+.al-lightbox-nav::before {
+  content: "";
+  display: block;
+  width: 0.8rem;
+  height: 0.8rem;
+  margin: auto;
+  border-top: 0.15rem solid currentColor;
+  border-right: 0.15rem solid currentColor;
+}
+
+.al-lightbox-prev::before {
+  transform: translateX(15%) rotate(-135deg);
+}
+
+.al-lightbox-next::before {
+  transform: translateX(-15%) rotate(45deg);
+}
+
+.al-lightbox-nav:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 3px;
+}

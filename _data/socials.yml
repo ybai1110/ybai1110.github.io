@@ -1,5 +1,14 @@
 # Displayed in this order by jekyll-socials.
 email: samanthabai1011@gmail.com
-github_username: ybai1110
-linkedin_username: yu-bai-samantha
-cv_pdf: /assets/pdf/yu_bai_cv.pdf
+github:
+  title: GitHub
+  url: https://github.com/ybai1110
+  logo: fa-brands fa-github
+linkedin:
+  title: LinkedIn
+  url: https://www.linkedin.com/in/yu-bai-samantha
+  logo: fa-brands fa-linkedin
+cv:
+  title: CV (PDF)
+  url: /assets/pdf/yu_bai_cv.pdf
+  logo: ai ai-cv
